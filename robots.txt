@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fitfuuxdev.github.io/freshdom-krsk/sitemap.xml
