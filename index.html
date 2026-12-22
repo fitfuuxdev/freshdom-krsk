@@ -20,7 +20,7 @@
 <link rel="stylesheet" href="css/app.css?v=11">
 <script>document.documentElement.classList.add('js');</script>
 <style>
-:root{--fx1:#3FBF8F;--fx2:#143D2E;--fx3:#F7F4EA}
+:root{--fx1:#3FBF8F;--fx2:#143D2E;--fx3:#F7F4EA;--v12-onfx:#ffffff}
 
 :root{--bg:#F7F4EA;--white:#fff;--mint:#3FBF8F;--deep:#143D2E;--ink:#13342A;--mut:#5E7468;--line:rgba(19,52,42,.14);--disp:'Cormorant Garamond',Georgia,serif;--body:'Manrope',Arial,sans-serif;--mq-bg:#143D2E;--mq-fg:#F7F4EA}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -125,8 +125,9 @@ h1 em{font-style:italic;color:var(--mint)}
 @media(max-width:640px){.wrap,.hdr-in{width:calc(100% - 32px)}.srvs{grid-template-columns:1fr}.revs{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr}.strip div{border-left:0;border-top:1px solid var(--line)}.strip div:first-child{border-top:0}.gal{grid-template-columns:1fr 1fr}.gt:nth-child(1){grid-column:span 2;grid-row:auto}.gt:nth-child(1) img{aspect-ratio:4/3;height:auto}.hero{padding-top:100px}}
 
 </style>
+<link rel="stylesheet" href="css/fx12.css?v=12">
 </head>
-<body>
+<body data-v12-decor="waves">
 <div id="prog" aria-hidden="true"></div>
 
 <header class="hdr" data-hdr>
@@ -140,6 +141,7 @@ h1 em{font-style:italic;color:var(--mint)}
 
 <main id="top">
 <section class="hero">
+<div class="v12-art" aria-hidden="true"><span class="v12-orb v12-orb--a"></span><span class="v12-orb v12-orb--b"></span><span class="v12-orb v12-orb--c"></span><span class="v12-ring"></span>NaNNaNNaN</div>
   <div class="wrap hg">
     <div data-boot>
       <span class="kn">Красноярск · улица Весны, 6</span>
@@ -152,6 +154,8 @@ h1 em{font-style:italic;color:var(--mint)}
       <img src="img/freshdom/hero-sm.webp" srcset="img/freshdom/hero-sm.webp 800w, img/freshdom/hero-lg.webp 1600w" sizes="(max-width:1040px) 100vw, 46vw" width="800" height="700" alt="Фрешдом — сотрудница клининговой компании">
       <span class="hm-tag">5,0 · 8 оценок</span>
     </figure>
+    <figure class="v12-photo" aria-hidden="true"><img src="img/freshdom/g02-sm.webp" alt="" loading="lazy" width="320" height="272"></figure>
+    <svg class="v12-stamp" viewBox="0 0 140 140" aria-hidden="true" focusable="false"><defs><path id="v12st-freshdom" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><circle cx="70" cy="70" r="68" fill="var(--fx1)"/><circle cx="70" cy="70" r="45" fill="none" stroke="var(--v12-onfx)" stroke-opacity=".38" stroke-width="1.2"/><text><textPath href="#v12st-freshdom" startOffset="0">ФРЕШДОМ · УБОРКА · КРАСНОЯРСК · 2ГИС 5,0 ·</textPath></text><path class="v12-stamp-star" d="M70 53c2.4 10.6 6.4 14.6 17 17-10.6 2.4-14.6 6.4-17 17-2.4-10.6-6.4-14.6-17-17 10.6-2.4 14.6-6.4 17-17Z"/></svg>
   </div>
   <div class="fx-mq" aria-hidden="true"><div class="fx-mq-track"><div class="fx-mq-g"><span>Генеральная уборка</span><i>✦</i><span>После ремонта</span><i>✦</i><span>После аренды</span><i>✦</i><span>Офисы</span><i>✦</i><span>Ежедневно 08:00–20:00</span><i>✦</i><span>5,0 на 2ГИС · 8 оценок</span><i>✦</i><span>Генеральная уборка</span><i>✦</i><span>После ремонта</span><i>✦</i><span>После аренды</span><i>✦</i><span>Офисы</span><i>✦</i><span>Ежедневно 08:00–20:00</span><i>✦</i><span>5,0 на 2ГИС · 8 оценок</span><i>✦</i></div><div class="fx-mq-g"><span>Генеральная уборка</span><i>✦</i><span>После ремонта</span><i>✦</i><span>После аренды</span><i>✦</i><span>Офисы</span><i>✦</i><span>Ежедневно 08:00–20:00</span><i>✦</i><span>5,0 на 2ГИС · 8 оценок</span><i>✦</i><span>Генеральная уборка</span><i>✦</i><span>После ремонта</span><i>✦</i><span>После аренды</span><i>✦</i><span>Офисы</span><i>✦</i><span>Ежедневно 08:00–20:00</span><i>✦</i><span>5,0 на 2ГИС · 8 оценок</span><i>✦</i></div></div></div>
   <div class="strip">
@@ -247,7 +251,11 @@ h1 em{font-style:italic;color:var(--mint)}
     <span>© <span data-year></span> «Фрешдом» — клининговая компания в Красноярске.</span>
     <span>Данные и отзывы — из карточки на <a href="https://2gis.ru/krasnoyarsk/firm/70000001111118270" target="_blank" rel="noopener">2ГИС</a>. Не является публичной офертой.</span>
   </div>
+
+<div class="v12-word" aria-hidden="true">Фрешдом</div>
 </footer>
+
+<div class="v12-side" aria-hidden="true">Красноярск · клининг · 2ГИС 5,0</div>
 
 <div class="mbar" role="group" aria-label="Быстрая связь">
   <a href="tel:+79504241644">Позвонить</a>
@@ -257,5 +265,6 @@ h1 em{font-style:italic;color:var(--mint)}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Клининговая компания «Фрешдом»","url":"https://fitfuuxdev.github.io/freshdom-krsk/","image":"https://fitfuuxdev.github.io/freshdom-krsk/img/freshdom/og.jpg","telephone":"+79504241644","address":{"@type":"PostalAddress","streetAddress":"улица Весны, 6","addressLocality":"Красноярск","postalCode":"660135","addressRegion":"Красноярский край","addressCountry":"RU"},"geo":{"@type":"GeoCoordinates","latitude":"56.036945","longitude":"92.910944"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5","reviewCount":"8","bestRating":"5"},"priceRange":"₽₽","openingHours":["пн–вс 08:00–20:00"],"sameAs":["https://t.me/freshdom_admin"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Фрешдом","item":"https://fitfuuxdev.github.io/freshdom-krsk/"}]}</script>
 <script src="js/app.js?v=11" defer></script>
+<script src="js/fx12.js?v=12" defer></script>
 </body>
 </html>
